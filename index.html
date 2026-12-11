@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Deupal — Learn German A1–B2 Offline (English &amp; Nepali)</title>
+  <meta
+    name="description"
+    content="Deupal is a 100% offline German learning app (CEFR A1–B2) with 4,820+ vocabulary words, 51 grammar lessons, offline German audio, SM-2 flashcards, and English & Nepali translations."
+  />
+  <style>
+    :root {
+      --bg: #f9f9f8;
+      --card: #ffffff;
+      --border: #e5e5e7;
+      --ink: #161618;
+      --muted: #5c5c66;
+      --red: #c81e2b;
+      --gold: #d49b00;
+      --der: #2b5b84;
+      --der-bg: #eef4fa;
+      --die: #a8323b;
+      --die-bg: #fbeff0;
+      --das: #2e6f4e;
+      --das-bg: #eef6f1;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #111113;
+        --card: #1b1b1e;
+        --border: #2c2c30;
+        --ink: #f4f4f5;
+        --muted: #a1a1aa;
+        --red: #e0434e;
+        --gold: #f0b429;
+        --der: #89b4dc;
+        --der-bg: #182431;
+        --die: #e58e95;
+        --die-bg: #2e1a1d;
+        --das: #82c4a0;
+        --das-bg: #172920;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.6;
+    }
+    .flag-bar {
+      display: flex;
+      height: 4px;
+      width: 100%;
+    }
+    .flag-bar span:nth-child(1) { flex: 1; background: #161618; }
+    .flag-bar span:nth-child(2) { flex: 1; background: var(--red); }
+    .flag-bar span:nth-child(3) { flex: 1; background: var(--gold); }
+    main {
+      max-width: 820px;
+      margin: 40px auto;
+      padding: 0 20px 64px;
+    }
+    .hero, .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 32px;
+      margin-bottom: 20px;
+    }
+    .badge-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+    .pill {
+      display: inline-block;
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      border: 1px solid var(--border);
+      color: var(--muted);
+    }
+    .pill.der { background: var(--der-bg); color: var(--der); border-color: transparent; }
+    .pill.die { background: var(--die-bg); color: var(--die); border-color: transparent; }
+    .pill.das { background: var(--das-bg); color: var(--das); border-color: transparent; }
+    h1 {
+      margin: 0 0 10px;
+      font-size: 2.1rem;
+      letter-spacing: -0.025em;
+    }
+    .tagline {
+      margin: 0 0 22px;
+      font-size: 1.05rem;
+      color: var(--muted);
+    }
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .btn {
+      display: inline-block;
+      padding: 11px 18px;
+      border-radius: 10px;
+      font-weight: 600;
+      font-size: 0.94rem;
+      text-decoration: none;
+      border: 1px solid var(--border);
+      color: var(--ink);
+      background: transparent;
+    }
+    .btn.primary {
+      background: var(--ink);
+      color: var(--bg);
+      border-color: var(--ink);
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 16px;
+      margin-bottom: 20px;
+    }
+    .feature-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 22px;
+    }
+    .feature-card h2 {
+      margin: 0 0 8px;
+      font-size: 1.05rem;
+      letter-spacing: -0.01em;
+    }
+    .feature-card p {
+      margin: 0;
+      font-size: 0.94rem;
+      color: var(--muted);
+    }
+    h2.section-title {
+      margin: 0 0 10px;
+      font-size: 1.2rem;
+    }
+    p, li {
+      color: var(--muted);
+      font-size: 0.96rem;
+    }
+    ul { padding-left: 20px; margin: 10px 0 0; }
+    strong { color: var(--ink); }
+    a { color: var(--red); }
+    footer {
+      margin-top: 28px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="flag-bar"><span></span><span></span><span></span></div>
+  <main>
+    <section class="hero">
+      <div class="badge-row">
+        <span class="pill">100% Offline</span>
+        <span class="pill">CEFR A1–B2</span>
+        <span class="pill der">der</span>
+        <span class="pill die">die</span>
+        <span class="pill das">das</span>
+        <span class="pill">English &amp; नेपाली</span>
+      </div>
+      <h1>Deupal</h1>
+      <p class="tagline">
+        Learn German A1–B2 offline with English &amp; Nepali (नेपाली) meanings, structured grammar lessons, spaced-repetition flashcards, and offline German audio.
+      </p>
+      <div class="cta-row">
+        <a class="btn primary" href="privacy-policy.html">Privacy Policy</a>
+        <a class="btn" href="mailto:techgisoofficial@gmail.com">Support: techgisoofficial@gmail.com</a>
+      </div>
+    </section>
+
+    <section class="grid">
+      <div class="feature-card">
+        <h2>4,820+ Offline Words (A1–B2)</h2>
+        <p>
+          Instant search across German, English, and Nepali (Devanagari) with color-coded articles (<strong>der</strong>, <strong>die</strong>, <strong>das</strong>), plurals, and example sentences.
+        </p>
+      </div>
+      <div class="feature-card">
+        <h2>51 Grammar Lessons</h2>
+        <p>
+          Complete A1–B2 curriculum (12 A1, 13 A2, 14 B1, 12 B2) with rule tables, <strong>255 Redemittel</strong> speaking chunks, and <strong>255 quiz questions</strong>.
+        </p>
+      </div>
+      <div class="feature-card">
+        <h2>Offline German Audio (de-DE)</h2>
+        <p>
+          Tap-to-pronounce at <strong>Normal</strong> speed or <strong>Slow (0.6x)</strong> learner speed on vocabulary, examples, Redemittel, and flashcards.
+        </p>
+      </div>
+      <div class="feature-card">
+        <h2>SM-2 Flashcards &amp; Article Trainer</h2>
+        <p>
+          Tactile flip cards with <em>Again / Hard / Good / Easy</em> intervals, level filters, and rapid <strong>der / die / das</strong> gender drills.
+        </p>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2 class="section-title">Privacy-First &amp; Open Attribution</h2>
+      <ul>
+        <li><strong>Package ID:</strong> <code>com.deupal.app</code></li>
+        <li><strong>Zero Tracking:</strong> Runs completely offline on your device and collects zero personal data. Read the full <a href="privacy-policy.html">Privacy Policy</a>.</li>
+        <li><strong>Open Data Licenses:</strong> Dictionary metadata derived from Wiktionary / Kaikki.org (<code>CC-BY-SA 4.0</code>) and example sentences from Tatoeba.org (<code>CC-BY 2.0 FR</code>).</li>
+        <li><strong>Contact &amp; Feedback:</strong> Report issues directly inside the app via the flag icon or email <a href="mailto:techgisoofficial@gmail.com">techgisoofficial@gmail.com</a>.</li>
+      </ul>
+    </section>
+
+    <footer>
+      &copy; 2026 Deupal &middot; 100% Offline German Learning (A1&ndash;B2) &middot;
+      <a href="privacy-policy.html">Privacy Policy</a>
+    </footer>
+  </main>
+</body>
+</html>
